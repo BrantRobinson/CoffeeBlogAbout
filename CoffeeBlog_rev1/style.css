@@ -1,0 +1,124 @@
+* {
+    border: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'arial';
+}
+
+header {
+    background-image: url(./img/banner.jpg);
+    color: white;
+    margin: 0 auto;
+    height: 250px
+}
+
+main {
+    display: flex;
+    gap: 2em;
+    padding: 2em 0;
+}
+
+.about {
+    display: block;
+}
+
+.about h1 {
+    text-align: center;
+    padding: 1em;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    height: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: rgb(223, 206, 185);
+}
+
+img {
+    max-width: 100%;
+}
+
+.header-content {
+    text-align: center;
+    padding-top: 5em;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: end;
+    align-items: baseline;
+    gap: 1em;
+    padding-top: 2em;
+}
+
+.nav-title {
+    margin-right: auto;
+}
+
+.restrain-max-and-center {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.blog-section {
+    width: 65%;
+}
+
+.blog-item {
+    border-bottom: 2px solid grey;
+    margin-bottom: 2em;
+    padding: 1em 0;
+}
+
+.courses-section {
+
+}
+
+.courses-item {
+    border-bottom: 2px solid rgb(137, 49, 49);
+    margin-bottom: 2em;
+    padding: 1em 0;
+}
+.btn {
+    display: inline-block;
+    margin-top: .5em;
+    padding: .5em 2em;
+    border-radius: 100px;
+}
+
+.btn-blog {
+    background-image: linear-gradient(to right, rgb(53, 53, 53), grey);
+    color: white;
+}
+
+.btn-courses {
+    background-image: linear-gradient(to right, rgb(71, 30, 30), brown);
+    color: white;
+}
+
+.btn:hover {
+    box-shadow: 5px 5px 5px grey;
+    color: rgb(192, 186, 186);
+}
+
+.main-about-content {
+    display: flex;
+    max-width: 80%;
+    margin: 0 auto;
+    gap: 3em;
+}
+
+.about-img {
+    width: 50%;
+}
+
